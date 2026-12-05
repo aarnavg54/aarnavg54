@@ -3,8 +3,8 @@
 I'm Aarnav, a student, developer, and researcher interested in using computation to better understand real-world problems.
 
 My interests include:
-- 📊 Data science, machine learning, and Python
-- 🧬 Computational biology
+- 📊 Data science, deep learning, and Python
+- 🧬 Bioengineering and medical imaging
 - 📐 Mathematical applications and modeling
 
 I enjoy building projects that combine programming, quantitative thinking, and practical applications.
