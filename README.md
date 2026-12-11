@@ -1,4 +1,14 @@
 
+# Aarnav | Computational Science & Research
+
+### Student · Developer · Aspiring Researcher
+
+I am a student interested in applying computational methods, mathematical modeling, and machine learning to understand complex real-world problems.
+
+My interests lie at the intersection of computer science, bioengineering, mathematics, and scientific research. I enjoy developing computational tools and exploring how quantitative approaches can contribute to practical applications.
+
+---
+
 ## Research Interests
 
 <table>
@@ -13,9 +23,18 @@
     </td>
   </tr>
   <tr>
-    
     <td width="50%">
       <h3>📐 03. Applied Mathematics</h3>
+      Mathematical modeling, numerical methods, and quantitative analysis.
+    </td>
+    <td width="50%">
+      <h3>📊 04. Data Science</h3>
+      Statistical analysis, scientific computing, and visualization.
+    </td>
+  </tr>
+</table>
+
+---
 
 ## Technical Background
 
@@ -32,7 +51,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 **Development & Research Tools**
 
@@ -76,11 +95,3 @@ Explore my repositories for projects involving:
 <p align="center">
   <i>Exploring the intersection of computation, mathematics, and science.</i>
 </p>
-      Mathematical modeling, numerical methods, and quantitative analysis.
-    </td>
-    <td width="50%">
-      <h3>📊 04. Data Science</h3>
-      Statistical analysis, scientific computing, and visualization.
-    </td>
-  </tr>
-</table>
