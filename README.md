@@ -1,8 +1,6 @@
 
 # Aarnav | Computational Science & Research
 
-### Student · Developer · Aspiring Researcher
-
 I am a student interested in applying computational methods, mathematical modeling, and machine learning to understand complex real-world problems.
 
 My interests lie at the intersection of computer science, bioengineering, mathematics, and scientific research. I enjoy developing computational tools and exploring how quantitative approaches can contribute to practical applications.
@@ -62,15 +60,6 @@ My interests lie at the intersection of computer science, bioengineering, mathem
 ---
 
 ## Selected Projects
-
-I use computational approaches to explore problems across science, mathematics, and technology.
-
-Explore my repositories for projects involving:
-
-- Scientific computing and data analysis
-- Machine learning and deep learning
-- Mathematical modeling and simulation
-- Bioengineering and medical imaging
 
 **[Explore my GitHub repositories →](https://github.com/aarnavg54?tab=repositories)**
 
