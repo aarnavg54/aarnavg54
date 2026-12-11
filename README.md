@@ -1,3 +1,4 @@
+
 ## Hello there 👋
 
 I'm Aarnav, a student, developer, and researcher interested in using computation to better understand real-world problems.
@@ -33,16 +34,24 @@ I enjoy building projects that combine programming, quantitative thinking, and p
 
 ### 📊 GitHub Language Statistics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarnavg54&layout=compact&theme=radical&langs_count=8" alt="Top Programming Languages" />
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarnavg54&layout=compact&theme=radical&langs_count=8&hide_border=true"
+    alt="Top Programming Languages"
+    width="450"
+  />
 </p>
 
 ---
 
 ### 📈 GitHub Statistics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aarnavg54&show_icons=true&theme=radical" alt="GitHub Statistics" />
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=aarnavg54&show_icons=true&theme=radical&hide_border=true&count_private=true"
+    alt="GitHub Statistics"
+    width="450"
+  />
 </p>
 
 ---
