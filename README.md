@@ -33,4 +33,27 @@ I enjoy building projects that combine programming, quantitative thinking, and p
 ### 📊 GitHub Language Statistics
 
 <p align="left">
-  <img src="https://github-readme-stats.ver
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarnavg54&layout=compact&theme=radical&langs_count=8&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+### 📈 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=aarnavg54&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+</p>
+
+---
+
+### Connect with me at: 📩
+
+<p align="left">
+  <a href="mailto:aarnavg54@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://scholar.google.com/citations?user=kPk26LAAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+</p>
