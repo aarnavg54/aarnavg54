@@ -1,7 +1,7 @@
 
 # Aarnav | Computational Science & Research
 
-My interests lie at the intersection of computer science, bioengineering, mathematics, and scientific research.
+I am a student interested in the intersection of computer science, bioengineering, mathematics, and scientific research.
 
 ---
 
