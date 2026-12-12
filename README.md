@@ -1,9 +1,7 @@
 
 # Aarnav | Computational Science & Research
 
-I am a student interested in applying computational methods, mathematical modeling, and machine learning to understand complex real-world problems.
-
-My interests lie at the intersection of computer science, bioengineering, mathematics, and scientific research. I enjoy developing computational tools and exploring how quantitative approaches can contribute to practical applications.
+My interests lie at the intersection of computer science, bioengineering, mathematics, and scientific research.
 
 ---
 
