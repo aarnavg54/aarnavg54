@@ -5,7 +5,7 @@ I am a student interested in the intersection of computer science, bioengineerin
 
 ---
 
-## Research Interests
+## Research Focus
 
 <table>
   <tr>
